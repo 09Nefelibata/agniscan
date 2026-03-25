@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+*.pyc
+
+# Node
+node_modules/
+dist/
+.env
+
+# Env files (keep examples)
+.env
+!.env.example
+
+# DB
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Docker volumes
+postgres_data/
